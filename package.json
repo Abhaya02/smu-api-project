@@ -1,0 +1,23 @@
+{
+  "name": "smu-api-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "set NODE_ENV=test&& jest",
+    "test:coverage": "set NODE_ENV=test&& jest --coverage",
+    "test:q2": "node tests/api/q2_api_checks.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.2.2"
+  }
+}
